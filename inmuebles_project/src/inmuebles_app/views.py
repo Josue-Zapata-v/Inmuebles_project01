@@ -3,8 +3,8 @@ from .models import Propiedades, Propietarios
 # Create your views here.
 
 def listar_propietario(request):
-    propietario = Propietarios.objects.all()
-    return render(request, 'propietarios_list.html', {'propietario': propietario})
+    propietarios = Propietarios.objects.all()
+    return render(request, 'propietarios_list.html', {'propietarios': propietarios})
 
 def crear_propietario(request):
     if request.method == 'POST':
