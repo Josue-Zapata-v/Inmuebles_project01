@@ -16,3 +16,5 @@ class Propiedades(models.Model):
     
     def __str__(self):
         return self.direccion
+    
+    

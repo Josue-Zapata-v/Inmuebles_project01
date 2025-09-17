@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Crear Propietario</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+   
+    <h1>Crear Propietario</h1>
+    <form method="post">
+      {% csrf_token %}  
+      <label for="nombre">Nombre:</label>
+      <input type="text" name="nombre" id="nombre" required>
+      <label for="dni">DNI:</label>
+      <input type="text" name="dni" id="dni">
+      <button type="submit">GUARDAR</button>
+    </form>
+  <p>
+    <a href="{ % url 'listar_propietario'%}">ver listado</a>
+  </p>
+    
+</body>
+</html>
